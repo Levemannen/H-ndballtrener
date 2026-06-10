@@ -1,0 +1,27 @@
+{
+  "name": "Eksempelbank for Håndballøkta",
+  "exercises": [
+    {
+      "name": "Pasningssirkel med bevegelse",
+      "description": "Spillere står i sirkel, spiller pasning og løper etter ballen.",
+      "durationMinutes": 8,
+      "players": "6-14",
+      "equipment": ["Baller"],
+      "ageGroups": ["9-10", "11-12"],
+      "skill": "pasning",
+      "difficulty": "lett",
+      "coachTips": "Start rolig. Legg inn ny ball når flyten sitter."
+    },
+    {
+      "name": "Forsvarsføtter på linje",
+      "description": "Spillere jobber sidelengs langs linja og holder lav forsvarsstilling.",
+      "durationMinutes": 6,
+      "players": "Alle",
+      "equipment": ["Kjegler"],
+      "ageGroups": ["9-10", "11-12", "13-14"],
+      "skill": "forsvar",
+      "difficulty": "lett",
+      "coachTips": "Korte drag og mange pauser gir bedre kvalitet."
+    }
+  ]
+}
