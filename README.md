@@ -1,42 +1,52 @@
 # Håndballøkta
 
-En enkel, mobilvennlig webapp for håndballtrenere som vil lage gode økter raskt.
+Statisk trenerassistent for håndballag. Appen er klar for GitHub Pages og trenger ikke npm, Next, byggsteg eller lokal server.
 
-## Kjør lokalt
+## Filene du skal laste opp
 
-```bash
-npm install
-npm run dev
+Alle nødvendige filer ligger rett i hovedmappen:
+
+```text
+index.html
+app.js
+app.css
+icon.svg
+README.md
 ```
 
-Åpne deretter `http://localhost:3000`.
+Du trenger ikke åpne undermapper for å finne publiseringsfilene.
 
-## Last opp enkelt til GitHub Pages
+## Åpne lokalt
 
-For enklest mulig publisering kan du laste opp disse filene i roten av et GitHub-repo:
+Dobbeltklikk på `index.html`, eller åpne den i nettleseren.
 
-- `index.html`
-- `manifest.webmanifest`
-- `icon.svg`
-- `offline.html`
-- `sw.js`
-- `exercise-bank-example.json` er valgfri, men nyttig som mal for egne øvelsesbanker
+Appen bruker bare relative stier:
 
-Da trenger du ikke endre filnavn. GitHub Pages starter automatisk på `index.html`.
+- `./app.css`
+- `./app.js`
+- `./icon.svg`
 
-## Importere øvelsesbanker
+Data lagres lokalt i nettleseren med `localStorage`.
 
-Appen kan importere JSON-filer med øvelser. Bruk `exercise-bank-example.json` som mal.
-Du kan også eksportere øvelsesbanken fra appen og dele filen med andre trenere.
+## Laste opp til GitHub
 
-## Innhold i første versjon
+1. Opprett et nytt GitHub-repository.
+2. Last opp disse filene fra hovedmappen:
+   `index.html`, `app.js`, `app.css`, `icon.svg`, `README.md`.
+3. Commit endringene.
 
-- Øvelsesbank med 10 eksempeløvelser
-- Planlegger for 60, 75 og 90 minutter
-- Alder, fokusområde, antall spillere og antall trenere
-- Favoritter for øvelser og økter
-- Legg til, rediger og slett øvelser
-- Endre rekkefølge og varighet i økt
-- Kopier, skriv ut og del økt
-- Lokal lagring i nettleseren
-- PWA-støtte med manifest, ikon og enkel offline-side
+## Aktivere GitHub Pages
+
+1. Gå til repositoryet på GitHub.
+2. Åpne `Settings`.
+3. Velg `Pages`.
+4. Velg `Deploy from a branch`.
+5. Velg branch, for eksempel `main`.
+6. Velg publiseringsmappe `/root`.
+7. Trykk `Save`.
+
+GitHub Pages åpner `index.html` automatisk.
+
+## Backup
+
+Tidligere prosjektstruktur og gamle filer ligger i `_backup/`. De trengs ikke for publisering, men er beholdt slik at ingenting er slettet.
